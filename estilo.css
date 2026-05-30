@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'outgit' sans-serif;
+
+}
+
+body{
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;    
+    background: #212121;
+    transition: .5s;
+
+}
+header{
+    position: relative;
+    width: 100%;
+    height: 100px;
+    background: #217ac4;
+    display: flex;
+}
+h1{
+    margin-top: 20px;
+    margin-left: 20px;
+    color: #fff;
+}   
+p{
+    position: absolute;
+    top: 20px;
+    right: 80px;
+    color: #fff;
+    margin: 0;
+    text-align: right;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+
+
+/* formulario */
+main{
+    padding: 20px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+label{
+    
+    display: block;
+    margin-bottom: 12px;
+}
+input, select{
+    width: 300px;
+    height: 40px;
+    padding: 8px 10px;
+    margin-bottom: 16px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    background: #fff;
+    color: #000;
+}
+button{
+    width: 100px;
+    height: 30px;
+    background: #217ac4;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+}
+footer{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 50px;
+    background: #217ac4;
+}
+
+
+/* escuro e claro */
+.trilho{
+    width: 45px;
+    height: 25px;
+    background: #4d4d4d;
+    border-radius: 25px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+
+}
+.trilho .indicador{
+    width: 25px;
+    height: 25px;
+    background: #000;
+    border-radius: 50%;
+    transform: scale(.9);
+    position: absolute;
+    left: 0;
+    transition: .5s;
+}
+.trilho.dark{
+    background: #c3c3c3;
+}
+
+.trilho.dark .indicador{
+    background: #fff;
+    left: 20px;
+}
+body.dark{
+    background: #fff;
+}
+
+body.dark h1,body.dark p{
+    color: #000;
+}
+body.dark header{
+    background: #ebaa48;
+}
+body.dark button{
+    background: #ebaa48;
+}
+body.dark main{
+    color: #000;
+}
